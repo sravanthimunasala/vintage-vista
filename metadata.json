@@ -1,0 +1,6 @@
+{
+  "name": "Vintage Vista",
+  "description": "Premium e-commerce platform for Vintage Revival Fashion, celebrating curated clothing, raw heavy denim, and classic accessories inspired by the 70s, 80s, 90s, and Y2K eras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
